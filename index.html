@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nidhi Medhi</title>
+  <link rel="stylesheet" href="main.css" />
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Nidhi Medhi - Web Developer Portfolio. Showcasing projects, skills, and experience in modern web development.">
+  <meta name="keywords" content="Nidhi Medhi, Web Developer, React, Portfolio, HTML, CSS, JavaScript, Projects">
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+</head>
+
+<body>
+  <!-- SIDE ICONS (Left) -->
+  <div class="side-icons left-side">
+    <div class="side-icon-group">
+
+      <!-- LeetCode -->
+      <a href="https://leetcode.com/u/nidhimedhi/ " class="side-icon" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" alt="LeetCode">
+        <span class="tooltip">LeetCode</span>
+      </a>
+
+      <!-- HackerRank -->
+      <a href="https://www.hackerrank.com/profile/nidhi_medhi" class="side-icon" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/hackerrank.svg" alt="HackerRank">
+        <span class="tooltip">HackerRank</span>
+      </a>
+
+      <!-- codechef -->
+      <a href="https://www.codechef.com/users/medhinidhi" class="side-icon" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/codechef.svg" alt="codechef">
+        <span class="tooltip">codechef</span>
+      </a>
+
+    </div>
+    <div class="side-line"></div>
+  </div>
+
+
+  <!-- SIDE ICONS (Right) -->
+  <div class="side-icons right-side">
+    <div class="side-icon-group">
+      <a href="https://www.linkedin.com/in/nidhi-medhi-3829652b1/"
+        class="side-icon">
+        <ion-icon name="logo-linkedin"></ion-icon>
+        <span class="tooltip">LinkedIn</span>
+      </a>
+      <a href="https://github.com/nidhimedhi" class=" side-icon">
+        <ion-icon name="logo-github"></ion-icon>
+        <span class="tooltip">GitHub</span>
+      </a>
+      <a href="https://www.instagram.com/nidhimedhi/" class="side-icon">
+        <ion-icon name="logo-instagram"></ion-icon>
+        <span class="tooltip">Instagram</span>
+      </a>
+    </div>
+    <div class="side-line"></div>
+  </div>
+
+  <!-- NAVIGATION WRAPPER -->
+  <div class="navbar-container">
+
+    <!-- Top Navbar (Tablet & Laptop) -->
+    <div class="top-navbar">
+      <div class="nav-content">
+        <div class="logo">Nidhi.</div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="desktopThemeToggle">🌙</button>
+      </div>
+    </div>
+
+    <!-- Mobile Topbar -->
+    <div class="mobile-topbar">
+      <div class="logo">Nidhi.</div>
+      <button class="theme-toggle" id="themeToggle">🌙</button>
+    </div>
+
+    <!-- Bottom Navigation (Mobile Only) -->
+    <div class="bottom-navigation">
+      <div class="list active">
+        <a href="#home">
+          <span class="icon">
+            <ion-icon name="home-outline"></ion-icon>
+          </span>
+          <span class="text">Home</span>
+        </a>
+      </div>
+
+      <div class="list">
+        <a href="#about">
+          <span class="icon">
+            <ion-icon name="person-outline"></ion-icon>
+          </span>
+          <span class="text">About</span>
+        </a>
+      </div>
+
+      <div class="list">
+        <a href="#skills">
+          <span class="icon">
+            <ion-icon name="settings-outline"></ion-icon>
+          </span>
+          <span class="text">Skills</span>
+        </a>
+      </div>
+
+      <div class="list">
+        <a href="#projects">
+          <span class="icon">
+            <ion-icon name="briefcase-outline"></ion-icon>
+          </span>
+          <span class="text">Projects</span>
+        </a>
+      </div>
+
+      <div class="list">
+        <a href="#education">
+          <span class="icon">
+            <ion-icon name="school-outline"></ion-icon>
+          </span>
+          <span class="text">Education</span>
+        </a>
+      </div>
+
+      <div class="list">
+        <a href="#contact">
+          <span class="icon">
+            <ion-icon name="call-outline"></ion-icon>
+          </span>
+          <span class="text">Contact</span>
+        </a>
+      </div>
+
+      <div class="indicator">
+        <ion-icon name="home-outline"></ion-icon>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN PAGE CONTENT -->
+  <main class="main-content">
+    <div class="content-wrapper">
+
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-content" data-aos="fade-right">
+          <h1>Hi, I'm <span>Nidhi Medhi</span></h1>
+          <h2><span id="typed-text"></span></h2>
+          <p>I'm a professional Web Developer. My goal is to help & satisfy Local & Global Clients with impactful web
+            solutions.</p>
+
+          <div class="hero-buttons">
+            <a href="Nidhi_resume.pdf" download class="cta-button">Download RESUME</a>
+            <a href="#contact" class="cta-button secondary">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+          <img src="image2.png" alt="Hero Image">
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="about-section" data-aos="fade-up">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I'm a passionate <strong>Web Developer</strong> with a strong interest in creating
+              <strong>modern</strong>, <strong>responsive</strong>, and <strong>user-friendly</strong>
+              web applications. My journey in tech started with curiosity about how websites work,
+              and now I love building them from scratch with <strong>clean and efficient code</strong>.
+            </p>
+            <p>
+              Besides coding, I enjoy <strong>exploring new technologies</strong>,
+              <strong>solving problems</strong>, and <strong>continuously improving my skills</strong>
+              to stay updated with the <strong>latest industry trends</strong>.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="image1.png" alt="About Me">
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Skills -->
+      <!-- Skills -->
+      <section id="skills" class="skills-section" data-aos="fade-up">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <!-- Frontend -->
+          <div class="skill-box">
+            <ion-icon name="logo-html5"></ion-icon>
+            <h3>HTML5</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="logo-css3"></ion-icon>
+            <h3>CSS3</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="logo-javascript"></ion-icon>
+            <h3>JavaScript</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="logo-react"></ion-icon>
+            <h3>React</h3>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-box">
+            <ion-icon name="logo-python"></ion-icon>
+            <h3>Python</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="leaf-outline"></ion-icon>
+            <h3>Django</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="server-outline"></ion-icon>
+            <h3>SQL</h3>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-box">
+            <ion-icon name="git-branch-outline"></ion-icon>
+            <h3>Git</h3>
+          </div>
+          <div class="skill-box">
+            <ion-icon name="logo-github"></ion-icon>
+            <h3>GitHub</h3>
+          </div>
+          <div class="skill-box">
+            <img src="image.png" alt="DSA Logo" style="width:90px;height:80px;">
+            <h3>DSA</h3>
+          </div>
+          <div class="skill-box">
+            <img src="image3.png" alt="C++ Logo" style="width:80px;height:80px;">
+             <h3>cpp</h3>
+          </div>
+        </div>
+      </section>
+      <!-- Projects -->
+      <section id="projects" class="projects-section" data-aos="fade-up">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <!-- <img src="images/image.png" alt="Project 1">-->
+
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio built with HTML, CSS, and JavaScript.</p>
+            <div class="project-links">
+              <a href=" ">🔗 Link</a>
+
+            </div>
+          </div>
+          <div class="project-card">
+            <!-- <img src="images/image.png" alt="Project 1">-->
+            <h3>AI Enabled Web Portal For NA Certificate </h3>
+            <p>Developed visual animations for arrays, linked lists, stacks, queues, graphs, and trees.
+            </p>
+            <div class="project-links">
+              <a href=" ">🔗 Link</a>
+
+            </div>
+          </div>
+          <div class="project-card">
+            <!-- <img src="images/image.png" alt="Project 1">-->
+            <h3>Hospital-patient Management System </h3>
+            <p>Built backend with PHP + MySQL for authentication and data storage.</p>
+            <div class="project-links">
+              <a href=" ">🔗 Link</a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="education-section" data-aos="fade-up">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date">2023 - 2027</span>
+            <div class="content">
+              <h3>B.Tech (Electrical and Computer Engineering)</h3>
+              <p>MIT-World Peace University,Pune</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2022 - 2023</span>
+            <div class="content">
+              <h3>Higher Secondary</h3>
+              <p>Janata Vidyalaya,Khopoli</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2020 - 2021</span>
+            <div class="content">
+              <h3>Secondary School</h3>
+              <p>SMK school,Khopoli</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section" data-aos="fade-up">
+        <h2>Contact Me</h2>
+        <p>If you'd like to collaborate, feel free to reach out:</p>
+
+        <div class="contact-info">
+          <p><strong>Email:</strong> nidhi.medhi@mitwpu.edu.in</p>
+          <p><strong>Contact Number:</strong>9545815449</p>
+          <p><strong>Location:</strong> Pune, Maharashtra, India</p>
+        </div>
+
+        <!-- Form -->
+        <form id="contactForm" class="contact-form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+
+
+        <p id="formStatus" style="margin-top:10px; color:green;"></p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <script>
+    // Paste your Google Apps Script Web App URL here
+    const scriptURL =
+      "https://script.google.com/macros/s/AKfycbzWCk_CBDSJx488Hwc1I8g4dp0T615Dwg4K8wpgeDio7uiaZnUdK0-wZeMOHBOUH87olg/exec";
+
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const formData = {
+        name: this.name.value,
+        email: this.email.value,
+        message: this.message.value
+      };
+
+      fetch(scriptURL, {
+          method: "POST",
+          body: JSON.stringify(formData)
+        })
+        .then(res => res.json())
+        .then(() => {
+          document.getElementById("formStatus").innerText = "Message sent successfully!";
+          this.reset();
+        })
+        .catch(err => {
+          document.getElementById("formStatus").innerText = "Error sending message.";
+          console.error(err);
+        });
+    });
+  </script>
+  <script>
+    document.querySelectorAll('.side-icon').forEach(icon => {
+      icon.addEventListener('touchstart', () => icon.click(), {
+        passive: true
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>
